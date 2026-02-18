@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: #fff;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #020617;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #3b82f6;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url("https://imgs.search.brave.com/a_gDr7R1iyMKHi1eNTFYp4q8mi34IdMWGaTkomJkvBE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZm90b3IuY29t/L2FwcC9mZWF0dXJl/cy9pbWcvc3RlcF9u/ZXcvY2FyL2Z0X2Jn/X3N0ZXBfY2FyMS5q/cGc")
+  center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #2563eb;
+}
+
+/* CARD */
+.card {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #3b82f6;
+  border-radius: 25px;
+}
+
+/* SERVICES */
+.services {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  flex: 1;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+
+/* BACK TO TOP */
+.top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #3b82f6;
+  color: white;
+  padding: 12px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+.typing {
+  color: #3b82f6;
+  margin-top: 10px;
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+.stats h1 {
+  color: #3b82f6;
+}
+.mode {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+.light {
+  background: #f8fafc;
+  color: black;
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abdul Malik | Portfolio</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- ICONS -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Portfolio</h2>
+  <ul>
+    <li><a href="#home"><i class="fa fa-house"></i> Home</a></li>
+    <li><a href="#about"><i class="fa fa-user"></i> About</a></li>
+    <li><a href="#skills"><i class="fa fa-code"></i> Skills</a></li>
+    <li><a href="#services"><i class="fa fa-briefcase"></i> Services</a></li>
+    <li><a href="#contact"><i class="fa fa-envelope"></i> Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Hi, I'm Abdul Malik</h1>
+  <p>Web Developer & Digital Marketing Learner</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<!-- ABOUT -->
+<section class="card" id="about">
+  <h2><i class="fa fa-user"></i> About Me</h2>
+  <p>
+    I am a passionate beginner web developer who loves creating
+    clean, animated and user-friendly websites.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="card" id="skills">
+  <h2><i class="fa fa-code"></i> Skills</h2>
+  <div class="skills">
+    <span><i class="fa-brands fa-html5"></i> HTML</span>
+    <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+    <span><i class="fa fa-search"></i> SEO</span>
+    <span><i class="fa-brands fa-github"></i> GitHub</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="card" id="services">
+  <h2><i class="fa fa-briefcase"></i> Services</h2>
+  <div class="services">
+    <div class="box">
+      <i class="fa fa-laptop-code"></i>
+      <h3>Web Development</h3>
+      <p>Modern & responsive websites.</p>
+    </div>
+    <div class="box">
+      <i class="fa fa-bullhorn"></i>
+      <h3>Digital Marketing</h3>
+      <p>SEO & social media basics.</p>
+    </div>
+    <div class="box">
+      <i class="fa fa-pen-nib"></i>
+      <h3>UI Design</h3>
+      <p>Clean & professional UI.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="card" id="contact">
+  <h2><i class="fa fa-envelope"></i> Contact</h2>
+  <p><i class="fa fa-envelope"></i> abdulmalik@gmail.com</p>
+  <p><i class="fa-brands fa-linkedin"></i> linkedin.com/in/abdulmalik</p>
+  <p><i class="fa-brands fa-github"></i> github.com/abdulmalik</p>
+</section>
+
+<footer>
+  <p>© 2026 Abdul Malik</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<a href="#home" class="top"><i class="fa fa-arrow-up"></i></a>
+
+</body>
+</html>
+<h1>Hi, I'm Abdul Malik</h1>
+<h2 class="typing"></h2>
+<script>
+const texts = ["Web Developer", "UI Designer", "Digital Marketer"];
+let i = 0, j = 0;
+
+function type() {
+  if (j < texts[i].length) {
+    document.querySelector(".typing").innerHTML += texts[i].charAt(j);
+    j++;
+    setTimeout(type, 120);
+  } else {
+    setTimeout(erase, 2000);
+  }
+}
+function erase() {
+  if (j > 0) {
+    document.querySelector(".typing").innerHTML =
+      texts[i].substring(0, j - 1);
+    j--;
+    setTimeout(erase, 80);
+  } else {
+    i = (i + 1) % texts.length;
+    setTimeout(type, 500);
+  }
+}
+type();
+</script>
+<section class="card">
+  <h2><i class="fa fa-folder-open"></i> Projects</h2>
+  <div class="services">
+    <div class="box">
+      <i class="fa fa-globe"></i>
+      <h3>Portfolio Website</h3>
+      <p>Personal responsive portfolio.</p>
+    </div>
+    <div class="box">
+      <i class="fa fa-cart-shopping"></i>
+      <h3>E-Commerce UI</h3>
+      <p>Modern shopping UI design.</p>
+    </div>
+    <div class="box">
+      <i class="fa fa-chart-line"></i>
+      <h3>SEO Landing Page</h3>
+      <p>Optimized for search engines.</p>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <h2><i class="fa fa-comments"></i> Testimonials</h2>
+  <div class="services">
+    <div class="box">
+      <p>"Very professional and creative work!"</p>
+      <h4>– Internship Mentor</h4>
+    </div>
+    <div class="box">
+      <p>"Delivered work on time with quality."</p>
+      <h4>– Team Lead</h4>
+    </div>
+  </div>
+</section>
+<section class="card stats">
+  <div>
+    <h1>10+</h1>
+    <p>Projects</p>
+  </div>
+  <div>
+    <h1>6+</h1>
+    <p>Months Experience</p>
+  </div>
+  <div>
+    <h1>5+</h1>
+    <p>Skills</p>
+  </div>
+</section>
+<button onclick="toggleMode()" class="mode">
+  <i class="fa fa-moon"></i>
+</button>
+<script>
+function toggleMode() {
+  document.body.classList.toggle("light");
+}
+</script>
+<a href="resume.pdf" class="btn" download>
+  <i class="fa fa-download"></i> Download Resume
+</a>
